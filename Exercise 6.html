@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application for Locational Clearance</title>
+</head>
+<body>
+    <form>
+        <table border="1" cellpadding="9" cellspacing="1" width="100%">
+            
+            <tr>
+                <td colspan="3" align="center">
+                    Republic of the Philippines<br>
+                    City Government of Calbayog<br>
+                    <strong>CITY PLANNING AND DEVELOPMENT OFFICE</strong><br>
+                    Province of Samar<br>
+                    <h3>APPLICATION FOR LOCATIONAL CLEARANCE</h3>
+                </td>
+            </tr>
+
+            
+            <tr>
+                <td colspan="1.5">
+                    Application No.: <input type="text" name="app_no" size="25" />
+                </td>
+                <td colspan="1.5">
+                    Date Issued: <input type="date" name="date_issued" />
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="1.5">
+                    Date of Receipt: <input type="date" name="date_receipt"/> 
+                </td>
+                <td colspan="1.5">
+                    Amount Paid: <input type="text" name="amount_paid" size="25" />
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="1.5">
+                    1. NAME OF APPLICANT (Last, First, Middle)<br>
+                    <input type="text" name="applicant_name" value="BIONG, MA. LOWILA, M." size="40" required="required" />
+                </td>
+                <td colspan="1.5">
+                    2. NAME OF CORPORATION<br>
+                    <input type="text" name="corp_name" value="N/A" size="40"/>
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="1.5">
+                    3. ADDRESS/TELEPHONE OF APPLICANT<br>
+                    <input type="text" name="applicant_address" value="P-5, BRGY. MATOBATO, CALBAYOG CITY, SAMAR" size="40" />
+                </td>
+                <td colspan="1.5">
+                    4. ADDRESS / TELEPHONE OF CORPORATION<br>
+                    <input type="text" name="corp_address" value="N/A" size="40" />
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="1.5">
+                    5. NAME OF AUTHORIZED REPRESENTATIVE<br>
+                    <input type="text" name="auth_rep_name" value="TRISHA JEAN D. FUELLAS" size="40"/>
+                </td>
+                <td colspan="1.5">
+                    6. ADDRESS / TELEPHONE OF AUTHORIZED REPRESENTATIVE<br>
+                    <input type="text" name="auth_rep_address" value="P-5, BRGY. MATOBATO, CALBAYOG CITY, SAMAR 09060486605" size="40"/>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="1.5">
+                    7. PROJECT TYPE<br>
+                    <input type="text" name="project_type" value="CONSTRUCTION OF TWO-STOREY RESIDENTIAL BUILDING" size="40"/>
+                </td>
+                <td colspan="1.5">
+                    8. PROJECT NATURE<br>
+                    <label><input type="checkbox" name="nature_new" checked="checked" /> New Development</label>
+                    <label><input type="checkbox" name="nature_others" /> Others (Specify)</label> <input type="text" name="nature_specify" size="15"/>
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="1.5">
+                    9. PROJECT LOCATION (No., Street, City/Municipality, Province)<br>
+                    <input type="text" name="project_loc" value="PUROK 5, BRGY. MATOBATO, CALBAYOG CITY, SAMAR, 6710" size="40"/>
+                </td>
+                <td colspan="1.5">
+                    10. PROJECT AREA (In square meters)<br>
+                    Lot = <input type="text" name="area_lot" value="243.00" size="10" /><br>
+                    Building = <input type="text" name="area_bldg" value="103.80" size="10" /> Improvement = <input type="text" name="area_imp" size="10"/>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="1.5">
+                    11. RIGHT OVER LAND<br>
+                    <label><input type="checkbox" name="land_owner" checked="checked" /> Owner</label>
+                    <label><input type="checkbox" name="land_lease" /> Lease</label>
+                    <label><input type="checkbox" name="land_others" /> Others (Specify)</label> <input type="text" name="land_specify" size="12"/>
+                </td>
+                <td colspan="1.5">
+                    12. PROJECT TENURE<br>
+                    <label><input type="checkbox" name="tenure_perm" checked="checked" /> Permanent</label>
+                    <label><input type="checkbox" name="tenure_temp" /> Temporary</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    13. EXISTING LAND USE OF THE PROJECT SITE<br>
+                    <label><input type="checkbox" name="use_res" checked="checked" /> RESIDENTIAL</label>
+                    <label><input type="checkbox" name="use_com" /> COMMERCIAL</label>
+                    <label><input type="checkbox" name="use_oth" /> OTHERS</label>
+                    <label><input type="checkbox" name="use_agri" /> AGRICULTURAL (Specify crop)</label> <input type="text" name="agri_crop" size="15" /><br>
+                    <label><input type="checkbox" name="use_inst" /> INSTITUTIONAL</label>
+                    <label><input type="checkbox" name="use_ind" /> INDUSTRIAL</label>
+                    <label><input type="checkbox" name="use_vac" /> VACANT / IDLE</label>
+                    <label><input type="checkbox" name="use_ten" /> Tenanted</label>
+                    <label><input type="checkbox" name="use_noten" /> Not Tenanted</label>
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="3">
+                    14. PROJECT COST (In pesos, write in words and figures)<br>
+                    <strong>SIX HUNDRED FIFTY-FOUR THOUSAND NINE HUNDRED NINETY-SEVEN PESOS AND SIX CENTAVOS</strong> 
+                    (Php <input type="text" name="project_cost" value="654,997.06" size="15" />)
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    15. IS THE PROJECT APPLIED FOR THE SUBJECT OF WRITTEN NOTICE (S) FROM THIS BOARD AND/OR LOCAL GOVERNMENT UNIT?<br>
+                    <label><input type="checkbox" name="notice_yes" /> <strong>YES</strong> (Please indicate the following)</label> 
+                    Issuing Officer <input type="text" name="notice_officer" size="18" /> 
+                    Order in the Notice <input type="text" name="notice_order" size="15" /> 
+                    Date of Notice <input type="date" name="notice_date" /><br>
+                    <label><input type="checkbox" name="notice_no" checked="checked" /> <strong>NO</strong></label>
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="3">
+                    16. IS THE PROJECT APPLIED FOR THE SUBJECT OF RELATED ACTION(S) WITH THE OTHER OFFICES OF THE BOARD AND/OR LOCAL GOVERNMENT UNIT?<br>
+                    <label><input type="checkbox" name="action_yes" /> <strong>YES</strong> (Please indicate the following)</label> 
+                    Issuing Officer <input type="text" name="action_officer" size="18" /> 
+                    Order in the Notice <input type="text" name="action_order" size="15" /> 
+                    Date of Notice <input type="date" name="action_date" /><br>
+                    <label><input type="checkbox" name="action_no" checked="checked" /> <strong>NO</strong></label>
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="3">
+                    17. PREFERRED MODE OF RELEASE OF DECISION<br>
+                    <label><input type="checkbox" name="rel_pickup" /> Pick - Up</label>
+                    <label><input type="checkbox" name="rel_mail" /> By mail addressed to</label> <input type="text" name="mail_address" size="25" 
+                    <label><input type="checkbox" name="rel_applicant" /> Applicant</label>
+                    <label><input type="checkbox" name="rel_auth" checked="checked" /> Authorized Representative</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="1.5">
+                    18. SIGNATURE OF APPLICANT
+                </td>
+                <td colspan="1.5">
+                    19. SIGNATURE OF AUTHORIZED REPRESENTATIVE
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    Republic of the Philippines<br>
+                    City of Calbayog S.S.<br>
+                    Province of Samar<br><br>
+            
+                    <strong>SUBSCRIBED AND SWORN TO</strong> before me this <input type="text" name="sworn_day" size="3" /> day of <input type="text" name="sworn_month" size="10" /> 2025 at the City of Calbayog, Province of Samar. Affiant exhibited his/her Community Tax Certificate No. <input type="text" name="ctc_no" value="12832595" size="12" /> issued at Calbayog City on <input type="text" name="ctc_date" value="September 3," size="10" /> 2025.
+                </td>
+            </tr>
+          
+            <tr>
+                <td colspan="3" align="center">
+                    <input type="submit" name="submit_form" value="Submit Application" />
+                </td>
+            </tr>
+        </table>
+    </form>
+    <a href="Exercise 9.html">Back to Homepage</a>
+</body>
+</html>

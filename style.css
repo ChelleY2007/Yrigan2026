@@ -1,0 +1,58 @@
+body {
+    background-color: rgb(253, 229, 248);
+    color: #270241;
+    padding: 30px 20px;
+    font-family: ;'Courier New', 'Courier New', 'Courier', 'monospace'
+    line-height: 1.6;
+
+}
+
+h1{
+    text-align: center;
+    text-shadow: 4px 4px 8px rgb(203, 41, 243);
+    text-decoration: underline;
+    font-size: 2.1rem;
+    letter-spacing: 2px;
+    padding: 30px 20px 10px 20px;
+    border-radius: 10px 10px 0 0;
+    background-color: rgb(244, 184, 255);
+}
+
+h2+h3{
+    color: #000000;
+    font-size: 1.4rem;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    padding-left: 12px;
+    border-left: 5px solid #7a30ae;
+}
+
+h3{
+    background-color: #f5d3fb;
+    font-size: 1.3rem;
+    font-weight: normal;
+    text-align: justify;
+    padding:20px 25px ;
+    margin-bottom: 20px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+ul{
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+li{
+    background-color:#f5d3fb;
+    font-size: 1.3rem;
+    font-weight: normal;
+    text-align: justify;
+    padding:20px 25px ;
+    margin-bottom: 20px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    justify-content: center;
+}
